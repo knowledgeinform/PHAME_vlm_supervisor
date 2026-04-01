@@ -1,0 +1,28 @@
+CHROMA_PERSIST: "./chroma_db/trusted_refs_sentence-transformers-all-MiniLM-L6-v2"
+CADQUERY_EXAMPLES_CHROMA_PERSIST: "./chroma_db/cadquery_example_parts/db/"
+WINDCHILL_CHROMA_PERSIST: "./chroma_db/windchill-sentence-transformers-all-MiniLM-L6-v2"
+WINDCHILL_EXPORT_DIR: "./chroma_db/Windchill_Export"
+LIBRARIAN_EMBEDDING_MODEL: "sentence-transformers/all-MiniLM-L6-v2"
+CADQUERY_EXAMPLES_EMBEDDING_MODEL: "sentence-transformers/all-MiniLM-L6-v2"
+WINDCHILL_EMBEDDING_MODEL: "clip-ViT-B-32"
+SUPERVISOR_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+LIBRARIAN_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+PLAN_DESIGNER_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+PLAN_CRITIC_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+WINDCHILL_DESIGNER_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+WINDCHILL_CRITIC_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+CAD_GENERATION_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+CAD_FIXING_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+WINDCHILL_CAD_GENERATION_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+WINDCHILL_CAD_FIXING_CHAT_MODEL: "@openai-phame-pg/gpt-5.4"
+CAD_GENERATION_AGENT_TYPE: "CADQUERY"
+FORCE_WINDCHILL_MODE: True
+SOLIDWORKS_MACRO_EXAMPLES:
+  - "./solidworks/human_gen_examples"
+WINDCHILL_TOP_K: 3
+LOG_LEVEL: "DEBUG"
+LOG_WRAP_COL: 120
+CHAT_VLM_INPUT_MODEL: "@openai-phame-pg/gpt-5.4"
+CHAT_VLM_VISION_CRITIC_MODEL: "@openai-phame-pg/gpt-5.4"
+CHAT_VLM_FEEDBACK_MODEL: "@openai-phame-pg/gpt-5.4"
+CHAT_VLM_MAX_CRITIC_LOOPS: 10
